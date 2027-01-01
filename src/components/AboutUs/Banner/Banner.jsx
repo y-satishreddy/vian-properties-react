@@ -1,5 +1,5 @@
 import Navbar from "../../Navbar/Navabar";
-import "./Banner.css";
+import "./banner.css";
 const Banner = () => {
   return (
     <section className="banner relative w-full h-screen">

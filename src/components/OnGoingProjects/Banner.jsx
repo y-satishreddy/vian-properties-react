@@ -1,5 +1,5 @@
 import Navbar from "../Navbar/Navabar";
-import OnGoingProjectsBanner from "../../assets/onGoingProjectsBanner.png";
+import OnGoingProjectsBanner from "../../assets/OnGoingProjectsBanner.png";
 const Banner = () => {
   return (
     <div className="relative flex flex-col bg-[#F0F0F0] pb-[20px] md:pb-[40px]">

@@ -3,7 +3,7 @@ import "swiper/css/effect-fade";
 import "swiper/css/pagination";
 import { Autoplay, EffectFade, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
-import LeadershipImage from "../../../assets/aboutUs/leadership.png";
+import LeadershipImage from "../../../assets/aboutUs/Leadership.png";
 import "./leadership.css";
 const Leadership = () => {
   const leaders = [

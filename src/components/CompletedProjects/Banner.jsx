@@ -1,5 +1,5 @@
 import Navbar from "../Navbar/Navabar";
-import VianValleyImage from "../../assets/vianValleyBanner.png";
+import VianValleyImage from "../../assets/vianValleybanner.png";
 const Banner = () => {
   return (
     <div className="relative flex flex-col bg-[#F0F0F0] pb-[20px] md:pb-[40px]">
