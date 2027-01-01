@@ -1,0 +1,11 @@
+.orange-color {
+  color: #f47920;
+}
+.heading {
+  font-size: 32px; /* mobile default */
+  font-weight: 700;
+  line-height: 1.2;
+}
+.bg-cement-color {
+  background-color: #f0f0f0;
+}

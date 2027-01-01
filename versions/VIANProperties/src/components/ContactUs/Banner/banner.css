@@ -1,0 +1,15 @@
+.hero-contact-section {
+  background-image: url("../../../assets/contactUs/contactUsBanner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+  .hero-contact-section {
+    background-image: url("../../../assets/contactUs/contactUsMobileBanner.jpg");
+  }
+}
